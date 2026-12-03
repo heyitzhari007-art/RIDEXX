@@ -1,4 +1,3 @@
-import React from 'react'
 import FeatureCards from './FeatureCards.jsx'
 
 function Feature() {

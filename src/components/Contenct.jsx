@@ -1,5 +1,3 @@
-import React from 'react'
-
 function Contact() {
   return (
     <footer className="w-full  relative overflow-hidden  min-h-[550px] sm:min-h-[650px] flex flex-col items-center "  >

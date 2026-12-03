@@ -1,4 +1,3 @@
-import React from 'react'
 import bike from '../assets/about-bike.png'
 
 function About() {
