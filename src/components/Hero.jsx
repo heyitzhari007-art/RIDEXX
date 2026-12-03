@@ -1,4 +1,4 @@
-import bike from '../assets/Glossy Black Naked Sport Motorcycle Cutout.png'
+import bike from '../assets/bike-11.png'
 import Navbare from './Navbare.jsx'
 
 function Hero() {
